@@ -1,7 +1,8 @@
 name: NCCN versions
 on:
   schedule:
-    - cron: "17 21 * * 5"   # Friday 22:00 UTC = Saturday 05:00 Bangkok
+    - cron: "43 19 * * *"   # daily 19:43 UTC (02:43 Bangkok)
+    - cron: "43 22 * * *"   # daily 22:43 UTC (05:43 Bangkok), backup
   workflow_dispatch: {}
 permissions:
   contents: write
