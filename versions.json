@@ -1,6 +1,6 @@
 {
  "source": "nccn.org/guidelines/category_1 (+ category_2-4 under other_categories)",
- "fetched_at": "2026-12-15T14:49:19.112Z",
+ "fetched_at": "2026-12-15T16:15:40.939Z",
  "versions": {
   "Acute Lymphoblastic Leukemia": "3.2026",
   "Acute Myeloid Leukemia": "1.2027",
@@ -41,7 +41,7 @@
   "Myelodysplastic Syndromes": "1.2027",
   "Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions": "2.2026",
   "Myeloproliferative Neoplasms": "3.2026",
-  "Neuroblastoma": "2.2026",
+  "Neuroblastoma": "1.2027",
   "Neuroendocrine and Adrenal Tumors": "2.2026",
   "Non-Small Cell Lung Cancer": "2.2027",
   "Occult Primary": "1.2027",
