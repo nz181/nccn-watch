@@ -1,6 +1,6 @@
 {
  "source": "nccn.org/guidelines/category_1 (+ category_2-4 under other_categories)",
- "fetched_at": "2026-12-21T01:33:50.865Z",
+ "fetched_at": "2026-12-22T01:51:52.747Z",
  "versions": {
   "Acute Lymphoblastic Leukemia": "4.2026",
   "Acute Myeloid Leukemia": "1.2027",
@@ -34,7 +34,7 @@
   "Kidney Cancer": "2.2027",
   "Melanoma: Cutaneous": "3.2026",
   "Melanoma: Uveal": "2.2026",
-  "Merkel Cell Carcinoma": "1.2027",
+  "Merkel Cell Carcinoma": "2.2027",
   "Mesothelioma: Peritoneal": "1.2027",
   "Mesothelioma: Pleural": "1.2027",
   "Multiple Myeloma": "2.2027",
@@ -59,7 +59,7 @@
   "Small Bowel Adenocarcinoma": "2.2026",
   "Small Cell Lung Cancer": "2.2027",
   "Soft Tissue Sarcoma": "6.2026",
-  "Squamous Cell Skin Cancer": "1.2027",
+  "Squamous Cell Skin Cancer": "2.2027",
   "Systemic Light Chain Amyloidosis": "2.2027",
   "Systemic Mastocytosis": "3.2026",
   "T-Cell Lymphomas": "1.2027",
